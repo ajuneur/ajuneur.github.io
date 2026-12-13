@@ -20,17 +20,17 @@ const allPosts: Post[] = [
   {
     slug: "my-first-internship",
     date: "29 Sep 2026",
-    title: "my first internship, wrapped!",
+    title: "my first industry internship, wrapped!",
     excerpt:
-      "I wrapped up my internship at Shopee Singapore on 29 September! My first internship—and such a fruitful journey.",
+      "I wrapped up my internship at Shopee Singapore on 29 September! My first industry internship—and such a fruitful journey.",
     description:
-      "A short goodbye to my first internship at Shopee Singapore, and a thank-you to the people who made it so memorable.",
+      "A short goodbye to my first industry internship at Shopee Singapore, and a thank-you to the people who made it so memorable.",
     tag: "personal update",
-    note: "a little goodbye to my first internship.",
+    note: "a little goodbye to my first industry internship.",
     body: [
-      "I wrapped up my internship at Shopee Singapore on 29 September! It was my very first internship, and such a fruitful journey.",
+      "I wrapped up my internship at Shopee Singapore on 29 September! It was my very first industry internship, and such a fruitful journey.",
       "I’m really grateful to my mentor and colleagues for all their patience, kindness, and support. I’ll never forget my friends from Ego, or the friend who stayed with me when I had a panic attack at work. I felt so loved by everyone around me.",
-      "It was really great meeting and getting to know so many new friendss!!! Thank you for making my first internship so memorable 🧡",
+      "It was really great meeting and getting to know so many new friendss!!! Thank you for making my first industry internship so memorable 🧡",
     ],
     images: [
       {

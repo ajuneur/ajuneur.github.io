@@ -323,7 +323,7 @@ export default function Home() {
                 src="./posts/my-first-internship/shopee-polaroid.jpg"
                 alt="A Polaroid of Qihao in front of a large Shopee bag icon"
               />
-              <span><small>recent post</small>my first internship, wrapped!</span>
+              <span><small>recent post</small>my first industry internship, wrapped!</span>
             </a>
             <a className="hero-tile" href="./photos/leaves-in-a-pocket-of-light">
               <img

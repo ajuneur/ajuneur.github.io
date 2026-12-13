@@ -268,9 +268,9 @@ test("publishes the Shopee internship farewell", async () => {
   assert.equal(response.status, 200);
 
   const html = await response.text();
-  assert.match(html, /<title>my first internship, wrapped! — Qihao<\/title>/i);
+  assert.match(html, /<title>my first industry internship, wrapped! — Qihao<\/title>/i);
   assert.match(html, /29 Sep 2026/);
-  assert.match(html, /very first internship/i);
+  assert.match(html, /very first industry internship/i);
   assert.match(html, /friends from Ego/i);
   assert.match(html, /shopee-office-landscape\.jpg/);
   assert.match(html, /shopee-polaroid\.jpg/);
