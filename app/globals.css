@@ -1211,6 +1211,22 @@ footer > a {
   margin: 0 0 1.55em;
 }
 
+.post-article > h2 {
+  margin: 1.8em 0 0.65em;
+  font-size: 1.55em;
+  line-height: 1.2;
+}
+
+.post-article > ul {
+  margin: 0 0 1.55em;
+  padding-inline-start: 1.5em;
+  list-style: disc;
+}
+
+.post-article > ul > li + li {
+  margin-top: 0.45em;
+}
+
 .post-article .post-note {
   margin-bottom: 2.5em;
   color: var(--muted);

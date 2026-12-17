@@ -1,3 +1,5 @@
+import { casuallyCausally } from "./casually-causally.js";
+
 export type Post = {
   slug: string;
   date: string;
@@ -8,6 +10,7 @@ export type Post = {
   note: string;
   hidden?: boolean;
   body: Array<string | null>;
+  formattedBody?: string;
   images?: Array<{
     src: string;
     alt: string;
@@ -17,6 +20,17 @@ export type Post = {
 };
 
 const allPosts: Post[] = [
+  {
+    slug: "casually-causally",
+    date: "17 Dec 2026",
+    title: "Casually, Causally",
+    excerpt: "My very last monthly PhD stipend made me think about the people who made the whole thing possible.",
+    description: "A reflection on the end of my PhD stipend and the people who made my PhD possible.",
+    tag: "phd reflection",
+    note: "",
+    body: [],
+    formattedBody: casuallyCausally,
+  },
   {
     slug: "my-first-internship",
     date: "29 Sep 2026",

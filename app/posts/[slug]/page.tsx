@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { notFound } from "next/navigation";
 import { getPost, posts } from "../../post-data";
+import { FormattedPostBody } from "../formatted-post-body";
 
 type PostPageProps = {
   params: Promise<{ slug: string }>;
@@ -116,8 +117,10 @@ export default async function PostPage({ params }: PostPageProps) {
         ) : null}
 
         <article className="post-article">
-          <p className="post-note">{post.note}</p>
-          {post.body.map((paragraph, index) =>
+          {post.note && <p className="post-note">{post.note}</p>}
+          {post.formattedBody ? (
+            <FormattedPostBody text={post.formattedBody} />
+          ) : post.body.map((paragraph, index) =>
             paragraph === null ? (
               <div className="dream-break" aria-hidden="true" key={index}>
                 * * *
