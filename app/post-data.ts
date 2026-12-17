@@ -22,6 +22,7 @@ export type Post = {
 const allPosts: Post[] = [
   {
     slug: "casually-causally",
+    hidden: true,
     date: "17 Dec 2026",
     title: "Casually, Causally",
     excerpt: "My very last monthly PhD stipend made me think about the people who made the whole thing possible.",
